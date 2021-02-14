@@ -41,7 +41,7 @@ Network layer
 Static IP addressing & DHCP
 
 IP datagram
-TTL field - avoid endless loop
+TTL field - avoid an endless loop
 
 IP address - Network IP+Host id
 
@@ -49,3 +49,4 @@ IP address classes
 
 ARP - to find the hardware address
 
+![arp](https://prnt.sc/zfytsg)
