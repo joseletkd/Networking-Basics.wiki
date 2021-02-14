@@ -6,14 +6,16 @@ Crosstalk -
 
 Networking devices
 ----------------
-Hub layer 1 device
-# Collision domain 
-Switch layer 2
-# Inspect the data, reduce collision domain
+
+1.Hub layer 1 device
+-Collision domain 
+
+2.Switch layer 2
+-Inspect the data, reduce collision domain
 
 Both are used on single n/w
 
-Router - layer 3
+3.Router - layer 3
 Used on independent n/w’s, used in LAN & WANs
 Routing table - to find optimal path
 
