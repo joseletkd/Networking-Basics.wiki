@@ -49,4 +49,4 @@ IP address classes
 
 ARP - to find the hardware address
 
-![arp](https://prnt.sc/zfytsg)
+![arp](https://www.practicalnetworking.net/wp-content/uploads/2017/01/traditional-arp-process.gif)
