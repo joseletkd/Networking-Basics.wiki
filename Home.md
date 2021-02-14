@@ -8,9 +8,9 @@ Networking devices
 ----------------
 
 Hub - layer 1 device
-- Collision domain 
+* Collision domain 
 Switch - layer 2
-- Inspect the data, reduce collision domain
+* Inspect the data, reduce collision domain
 
 Both are used on single n/w
 
