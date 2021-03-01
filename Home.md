@@ -50,3 +50,5 @@ IP address classes
 ARP - to find the hardware address
 
 ![arp](https://www.practicalnetworking.net/wp-content/uploads/2017/01/traditional-arp-process.gif)
+
+ARP Cache- table of ip address to mac address mappings
