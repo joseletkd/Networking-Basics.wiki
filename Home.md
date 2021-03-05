@@ -52,3 +52,29 @@ ARP - to find the hardware address
 ![arp](https://www.practicalnetworking.net/wp-content/uploads/2017/01/traditional-arp-process.gif)
 
 ARP Cache- table of ip address to mac address mappings
+
+Types of nameservers -
+Caching/recursive nameservers
+root nameservers
+tld nameservers
+authoritative nameservers.
+
+DHCP protocol - n/w layer
+
+1) DHCP Discovery
+2) DHCP OFFER
+3) DHCP Request
+4) DHCP ACK
+
+DHCP Lease 
+
+**NAP**
+
+IP Masquerading
+
+VPNs - tunneling the traffic
+
+Proxies- cache data
+
+Reverse proxy - mutiple server behind it, looks like single server for client
+
